@@ -1,0 +1,159 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>Library.Database</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{d34a6fdc-799c-467c-b0d9-c7b9827e5df5}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>Library.Database</RootNamespace>
+    <AssemblyName>Library.Database</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="dbo\" />
+    <Folder Include="dbo\Tables\" />
+    <Folder Include="dbo\Stored Procedures\" />
+    <Folder Include="dbo\Views\" />
+    <Folder Include="dbo\Functions\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Tables\Countries.sql" />
+    <Build Include="dbo\Tables\Cities.sql" />
+    <Build Include="dbo\Tables\Nationalities.sql" />
+    <Build Include="dbo\Tables\Authors.sql" />
+    <Build Include="dbo\Tables\Genres.sql" />
+    <Build Include="dbo\Tables\Publishers.sql" />
+    <Build Include="dbo\Tables\Books.sql" />
+    <Build Include="dbo\Tables\GenreBooks.sql" />
+    <Build Include="dbo\Tables\AuthorBooks.sql" />
+    <Build Include="dbo\Tables\Customers.sql" />
+    <Build Include="dbo\Tables\Subscriptions.sql" />
+    <Build Include="dbo\Tables\Borrowings.sql" />
+    <Build Include="dbo\Tables\BorrowingsDetails.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertBook.sql" />
+    <Build Include="dbo\Views\vw_BookDetails.sql" />
+    <Build Include="dbo\Views\vw_CountryDetails.sql" />
+    <Build Include="dbo\Views\vw_CityDetails.sql" />
+    <Build Include="dbo\Views\vw_NationalityDetails.sql" />
+    <Build Include="dbo\Views\vw_AuthorDetails.sql" />
+    <Build Include="dbo\Views\vw_GenreDetails.sql" />
+    <Build Include="dbo\Views\vw_PublisherDetails.sql" />
+    <Build Include="dbo\Views\vw_CustomerDetails.sql" />
+    <Build Include="dbo\Views\vw_SubscriptionDetails.sql" />
+    <Build Include="dbo\Views\vw_BorrowingDetails.sql" />
+    <Build Include="dbo\Views\vw_BorrowingDetailDetails.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateBook.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteBook.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetBook.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchBooks.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertCountry.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateCountry.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteCountry.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetCountry.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchCountries.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertCity.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateCity.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteCity.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetCity.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchCities.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertNationality.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateNationality.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteNationality.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetNationality.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchNationalities.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchAuthors.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchGenres.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertPublisher.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdatePublisher.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeletePublisher.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetPublisher.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchPublishers.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertCustomer.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateCustomer.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteCustomer.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetCustomer.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchCustomers.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertSubscription.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateSubscription.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteSubscription.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetSubscription.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchSubscriptions.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertBorrowing.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateBorrowing.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteBorrowing.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetBorrowing.sql" />
+    <Build Include="dbo\Stored Procedures\usp_SearchBorrowings.sql" />
+    <Build Include="dbo\Stored Procedures\usp_InsertBorrowingDetail.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UpdateBorrowingDetail.sql" />
+    <Build Include="dbo\Stored Procedures\usp_DeleteBorrowingDetail.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetBorrowingDetail.sql" />
+    <Build Include="dbo\Functions\fn_CalculateEndDate.sql" />
+    <Build Include="dbo\Functions\fn_IsUnitPriceValudForBorrowing.sql" />
+    <Build Include="dbo\Functions\fn_IsSubscriptionValidForBorrowing.sql" />
+    <Build Include="dbo\Stored Procedures\usp_AssignAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UnassignAuthor.sql" />
+    <Build Include="dbo\Stored Procedures\usp_AssignGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_UnassignGenre.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetAuthorsForBook.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetGenresForBook.sql" />
+    <Build Include="dbo\Stored Procedures\usp_GetBooksForBorrowing.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="DEV.publish.xml" />
+    <None Include="TEST.publish.xml" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,21 @@
+Team 2:
+1. Complete repository unit tests for every repository.
+2. Make sure code coverage is above 80%. https://marketplace.visualstudio.com/items?itemName=FortuneNgwenya.FineCodeCoverage2022
+
+Team 1:
+3. Move connection string to appsettings.json from code. For now just for test project.
+4. Remove all hardcoded connection strings from the codebase and replace it with configuration settings. 
+   https://en.wikipedia.org/wiki/JSON
+   https://stackoverflow.com/questions/65110479/how-to-get-values-from-appsettings-json-in-a-console-application-using-net-core
+
+Team 3: 
+5. Review all repositories and create interfaces for them.
+   Place them in a separate folder named "Interfaces" in the repositories project.
+6. Research Unit of Work pattern. https://en.wikipedia.org/wiki/Unit_of_work
+
+General note for all teams:
+1. How to implement task in GitHub.
+   Create a new branch from develop-library, 
+   name it according to the task (e.g., team1/library-3), this means team 1 working on library task 3.
+   After completing the task, commit and push all changes, then create a pull request to develop-library branch.
+   Before commiting any changes, try to add meaningful commit messages.
